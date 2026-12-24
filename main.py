@@ -3,11 +3,13 @@
 A knitted sock-shaped shopfront reuniting single socks with their
 partners. This program copies the bundled 1024x1024 entry picture
 to entry.png in the grader output directory, trying the configured
-output dir first and falling back gracefully.
+MAKEFUN_OUTPUT_DIR first, then /output, then a local output folder,
+then the current directory, and always exiting cleanly.
 """
 
 import os
 import shutil
+import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -22,9 +24,11 @@ def main():
         try:
             os.makedirs(root, exist_ok=True)
             shutil.copyfile(src, os.path.join(root, "entry.png"))
+            break
         except OSError:
             continue
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
