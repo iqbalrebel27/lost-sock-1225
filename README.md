@@ -11,3 +11,7 @@ single socks with their partners — the building itself says so.
 
 `main.py` (stdlib only) copies the bundled `entry.jpg` (1024x1024)
 to `entry.png` in the output directory.
+
+R2: bolder dusk version — deep teal night sky for thumbnail contrast,
+four large striped socks across the toe bay window, brighter arched
+sign and an oversized 27 door plaque, warmer window glow.
