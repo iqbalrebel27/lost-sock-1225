@@ -1,13 +1,14 @@
-"""The Lost Sock Exchange, No. 27 — r2.
+"""The Lost Sock Exchange, No. 27 — final revision.
 
-R2 revision: deep teal dusk contrast so the cream sock building pops
-at thumbnail size, four large striped socks pinned across the toe
-bay window, and the arched sign plus big 27 number read instantly.
-A knitted sock-shaped shopfront reuniting single socks with their
-partners. This program copies the bundled 1024x1024 entry picture
-to entry.png in the grader output directory, trying the configured
-MAKEFUN_OUTPUT_DIR first, then /output, then a local output folder,
-then the current directory, and always exiting cleanly.
+Final revision: one giant coral knitted sock as the whole building —
+thick ribbed cuff carrying the THE LOST SOCK EXCHANGE sign, teal and
+cream sock stripes below it, a clear cream heel bulge, and the rounded
+cream toe cap as a glowing bay window of single unmatched socks. The
+arched teal door and oversized round 27 plaque read at thumbnail size,
+and nothing sits near the frame edges. This program copies the bundled
+1024x1024 entry picture to entry.png in the grader output directory,
+trying the configured MAKEFUN_OUTPUT_DIR first, then /output, then a
+local output folder, then the current directory, always exiting cleanly.
 """
 
 import os
